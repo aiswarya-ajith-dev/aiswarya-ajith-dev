@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Aiswarya Ajith 👋</h1>
-<h3 align="center">Front-End Developer · React · TypeScript · Responsive UI</h3>
+<h3 align="center">Full-Stack Developer · 3.5 years of experience</h3>
 
 <p align="center">
   <a href="https://aiswarya-ajith-dev.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -9,10 +9,7 @@
 
 ### About me
 
-- I build clean, responsive web interfaces with **React, TypeScript, JavaScript, HTML and SCSS**.
-- I've built dashboards, e-commerce storefronts, and business apps such as hospital, insurance and finance systems.
-- I'm currently learning more about **React and modern front-end tooling**.
-- I'm open to **front-end / web developer roles** and collaboration.
+I build web applications across the front end and back end with React, TypeScript and Python. My projects include a textile storefront, a chat dashboard, and hospital software for booking appointments and recording consultations.
 
 ### Tech stack
 
