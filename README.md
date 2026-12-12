@@ -7,6 +7,10 @@
 
 ---
 
+### Major project · Project Management
+
+Teams can plan a sprint, move tasks across a Kanban board, log time and review progress in reports. I built the workspace with **Next.js and TypeScript** and connected it to an **ASP.NET Core** API backed by **PostgreSQL and Redis**.
+
 ### About me
 
 I build web applications across the front end and back end with React, TypeScript and Python. My projects include a textile storefront, a chat dashboard, and hospital software for booking appointments and recording consultations.
@@ -25,7 +29,7 @@ I build web applications across the front end and back end with React, TypeScrip
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-### Featured projects
+### Other featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
